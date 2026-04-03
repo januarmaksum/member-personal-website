@@ -137,3 +137,10 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+drizzle/
+# Drizzle compiled files
+drizzle.config.js
+drizzle.config.d.ts
+drizzle.config.js.map
+drizzle.config.d.ts.map
